@@ -1,5 +1,9 @@
 # HireTrack: Job Portal & Applicant Tracking System
 
+**Live demo:** https://job-portal-barsha.onrender.com
+
+The live version runs on Render with a Neon PostgreSQL database. The first load can take about a minute. Click **Sign up** to try it. The demo password below works only for local setup.
+
 A full-stack web application where recruiters post jobs and manage applicants, job seekers
 search and apply with a PDF resume, and administrators oversee the platform.
 

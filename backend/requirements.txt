@@ -1,0 +1,12 @@
+Django>=5.2.8,<5.3
+djangorestframework>=3.16,<3.17
+djangorestframework-simplejwt>=5.5.1,<6
+django-cors-headers>=4.7,<5
+python-dotenv>=1.0,<2
+
+# Optional: uncomment to use PostgreSQL (set DB_ENGINE=postgres in .env)
+# psycopg[binary]>=3.2,<4
+
+whitenoise>=6,<7
+gunicorn>=23
+psycopg[binary]>=3.2,<4
